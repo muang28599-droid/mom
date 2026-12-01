@@ -1,6 +1,6 @@
 name: Build APK
 on: [push, workflow_dispatch] 
-permissions:
+permissions: 
   contents: write
 jobs:
   build:
